@@ -1,4 +1,8 @@
-# ZETCHD 本地前端
+# ZecGlyph
+
+![ZecGlyph Logo](public/art/zecglyph.png)
+
+[打开网页版](https://ghostxrun.github.io/zec/)
 
 来源 https://www.usezetchd.fun/ （2026-12-31 北京时间）
 
