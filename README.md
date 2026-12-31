@@ -2,7 +2,7 @@
 
 ![ZecGlyph Logo](public/art/zecglyph.png)
 
-[打开网页版](https://ghostxrun.github.io/zec/)
+[打开网页版](https://ghostxrun.github.io/zec/) · [项目 X 账号](https://x.com/ZecGlyphrun)
 
 来源 https://www.usezetchd.fun/ （2026-12-31 北京时间）
 
