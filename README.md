@@ -6,6 +6,8 @@
 
 来源 https://www.usezetchd.fun/ （2026-12-31 北京时间）
 
+**CA: TBA**
+
 ## 运行
 
 先解压整个压缩包。需要 Python 3.8 或更新版本，无需安装依赖。Windows 双击 start.bat，或在解压目录运行 `py -3 start.py`。macOS / Linux 在该目录运行 `python3 start.py`。浏览器会自动打开 http://127.0.0.1:8765/ 。保持终端开启，按 Ctrl+C 停止。请通过本地网址访问，直接打开 HTML 无法加载根路径资源。
