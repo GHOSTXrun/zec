@@ -6,7 +6,7 @@
 
 来源 https://www.usezetchd.fun/ （2026-12-31 北京时间）
 
-**CA：&nbsp;&nbsp;TBA**
+**CA：&nbsp;&nbsp;9d255N5f3y6wSrJ9uLYVAFeVQALiAKpMS8GEYKNXpump**
 
 ## 运行
 
